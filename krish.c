@@ -1,1 +1,0 @@
-printf("c is heere")
